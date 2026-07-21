@@ -1,0 +1,15 @@
+DOUYIN LOCAL SRT - HƯỚNG DẪN NHANH
+
+Yêu cầu: Windows 10/11, NVIDIA GPU, RAM từ 16 GB, SSD trống tối thiểu 25 GB và có mạng ở lần cài đầu.
+
+1. Cài Python 3.12, FFmpeg và Ollama.
+2. Giải nén toàn bộ gói vào một thư mục không dấu, ví dụ D:\DouyinSRT.
+3. Bấm đúp CAI_DAT.bat và chờ tải xong thư viện/model.
+4. Bấm đúp CHAY_TOOL.bat.
+5. Trình duyệt mở http://127.0.0.1:7860. Chọn video, giữ bật OCR và “Phân tích khung hình”, rồi bấm “Phân tích và tạo SRT”.
+
+Tool chạy local, không cần API trả phí. Không tắt cửa sổ dòng lệnh khi tool đang chạy.
+Nếu video không có sẵn phụ đề Trung trên hình, lần đầu ASR sẽ tải thêm model.
+Phân vai pyannote là tùy chọn và cần Hugging Face Read token; có thể để tắt.
+
+Lưu ý: bản dịch AI vẫn nên được người dùng đọc lại trước khi đăng video.

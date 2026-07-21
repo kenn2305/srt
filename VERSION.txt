@@ -1,0 +1,7 @@
+Douyin Local SRT 0.2.0
+Build: 2026-07-22
+
+Điểm chính:
+- OCR phụ đề Trung, ASR dự phòng và dịch SRT hoàn toàn local.
+- Phân tích khung hình để khóa vai trò, giới tính và cách xưng hô.
+- Hỗ trợ hàng đợi nhiều video, chỉnh SRT và giọng riêng theo nhân vật.
